@@ -37,14 +37,3 @@ OpenWeatherMap API를 연동하여 사용자가 검색한 도시 또는 주요 �
 * **Weather Icons / Material Icons**: 기상 상태 및 검색 인터페이스 독해성 향상을 위한 아이콘 팩
 
 ---
-
-## 📂 폴더 구조
-
-```text
-├── index.html          # 메인 구조 정의 및 Swiper 초기화 스크립트
-├── css/
-│   └── style.css       # 레이아웃 및 컴포넌트 스타일시트
-├── js/
-│   └── script.js       # API 데이터 페칭 및 동적 DOM 바인딩 로직
-└── images/
-    └── *.svg           # 날씨 상태별 에셋 이미지 폴더
